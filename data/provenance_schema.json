@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "insightengine:provenance_schema:v1",
+  "title": "InsightEngine Data Provenance Schema",
+  "version": "1.0.0",
+  "description": "Defines the four allowed provenance classifications for every data item, dashboard value, agent statement, report claim, and simulation output in InsightEngine. Every record must carry or inherit exactly one of these classes.",
+  "policy": {
+    "rule": "Every data item, dashboard value, agent statement, report claim, and simulation output must carry or inherit a provenance classification.",
+    "enforcement": "The ingestion pipeline, agent output schemas, report renderer, and simulation service must all enforce provenance classification. Records that cannot be classified must be quarantined and must not appear in evidence retrieval.",
+    "no_mixing_rule": "SYNTHETIC_DATA and SIMULATION_ASSUMPTION records must never be returned alongside REAL_PUBLIC_DATA records in production evidence retrieval without an explicit mode flag and visible label.",
+    "m5_special_rule": "The Walmart M5 forecasting dataset is historical competition data. It must never be described as current Walmart internal sales data. Every use in a report, simulation, or retrieval result must include its historical scope label: 'Walmart historical sales data (M5, 2011-2016, competition dataset)'."
+  },
+  "provenance_classes": {
+    "REAL_PUBLIC_DATA": {
+      "code": "REAL_PUBLIC_DATA",
+      "label": "Real Public Data",
+      "definition": "Data published by a public, external source. Includes SEC/regulatory filings, official corporate disclosures, government statistical publications, licensed public research datasets, and publicly accessible press releases. The data exists independently of InsightEngine and was produced by an identified external organisation.",
+      "allowed_use": [
+        "Primary factual evidence in agent findings and Executive Decision Reports",
+        "Baseline for deterministic financial calculations",
+        "Market and competitor context for analysis",
+        "Historical benchmark references when clearly labelled with their period and source",
+        "RAG retrieval corpus (after approval, ingestion, and provenance registration)"
+      ],
+      "prohibited_use": [
+        "Do not claim it represents current Walmart internal operational data",
+        "Do not present historical data as current without explicit period labelling",
+        "Do not use sources not yet registered in the source catalogue",
+        "Do not use sources whose terms have not been reviewed"
+      ],
+      "required_metadata": [
+        "source_id (references source_catalog.csv)",
+        "publisher",
+        "source_url",
+        "publication_date or filing_date",
+        "accessed_date (set at ingestion time)",
+        "covered_period (the time period the data describes)",
+        "license_or_usage_notes",
+        "raw_file_path (immutable reference to preserved raw file)"
+      ],
+      "display_requirements": {
+        "in_reports": "Cite as: [Source Name, Publisher, Publication Date]. Example: 'Walmart FY2024 Form 10-K, SEC/Walmart Inc., 2024-03-20'",
+        "in_ui": "Show source badge with publisher, date, and source_id. No special warning required.",
+        "in_retrieval_results": "Display source name, publication date, and covered period alongside every retrieved passage."
+      },
+      "can_be_cited_as_factual_walmart_information": true,
+      "citation_caveat": "Must be cited as a public disclosure or external source, not as insider or operational information. Coverage period must accompany any time-sensitive claim."
+    },
+    "DERIVED_DATA": {
+      "code": "DERIVED_DATA",
+      "label": "Derived Data",
+      "definition": "Values produced by a reproducible, versioned calculation or transformation applied to one or more identified REAL_PUBLIC_DATA records. Examples include computed growth rates, operating margins, review sentiment counts, category aggregations, currency-normalised comparisons, and indexed price series. Derived data is not a primary source; it inherits the limitations of its inputs.",
+      "allowed_use": [
+        "Supporting metrics in agent findings and Executive Decision Reports",
+        "Inputs to deterministic financial calculations (with source lineage)",
+        "Visualisation data points in charts (with source attribution)",
+        "Scenario baseline parameters (when source lineage is recorded)"
+      ],
+      "prohibited_use": [
+        "Do not present as equivalent in authority to the primary source",
+        "Do not use if the source inputs are SYNTHETIC_DATA or SIMULATION_ASSUMPTION",
+        "Do not omit source lineage from any derived value"
+      ],
+      "required_metadata": [
+        "source_id (a generated DERIVED_ prefixed ID)",
+        "input_source_ids (list of REAL_PUBLIC_DATA source_ids used as inputs)",
+        "formula_description (human-readable description of the transformation)",
+        "calculation_version (version of the calculation script or formula definition)",
+        "calculation_timestamp (UTC ISO-8601 datetime of calculation execution)",
+        "limitations_inherited (limitations carried over from input sources)"
+      ],
+      "display_requirements": {
+        "in_reports": "Label as 'Derived metric'. Show formula description and input sources. Example: 'Year-over-year revenue growth (derived from Walmart FY2024 10-K and FY2023 10-K)'",
+        "in_ui": "Show 'Derived' badge with hover/tooltip listing input sources and formula version.",
+        "in_retrieval_results": "Display 'Derived from: [source list]' and calculation timestamp."
+      },
+      "can_be_cited_as_factual_walmart_information": true,
+      "citation_caveat": "Must be labelled as a derived metric, not a primary source figure. Input sources and formula must be disclosed. Limitations of the source inputs apply."
+    },
+    "SYNTHETIC_DATA": {
+      "code": "SYNTHETIC_DATA",
+      "label": "Synthetic Data — NOT Walmart Data",
+      "definition": "Artificially generated data created for the purposes of software development, unit testing, UI demonstration, controlled evaluation, or system validation. It has no direct relationship to actual Walmart operations, financial results, customers, products, or markets, unless it is explicitly derived from and labelled as a transformation of REAL_PUBLIC_DATA.",
+      "allowed_use": [
+        "Unit and integration test fixtures",
+        "UI component development and demonstration",
+        "Controlled evaluation of pipeline behaviour",
+        "Simulation of edge cases for testing purposes"
+      ],
+      "prohibited_use": [
+        "Must NEVER appear in production evidence retrieval without an explicit synthetic mode flag",
+        "Must NEVER be mixed with REAL_PUBLIC_DATA in agent findings without clear separation",
+        "Must NEVER be presented to end users as Walmart facts, estimates, or approximations",
+        "Must NEVER be stored in production knowledge-base tables without the SYNTHETIC_DATA label"
+      ],
+      "required_metadata": [
+        "synthetic_id",
+        "generation_method (how the data was created)",
+        "purpose (what it is used for)",
+        "is_synthetic: true (programmatic flag)",
+        "created_by and created_at"
+      ],
+      "display_requirements": {
+        "in_reports": "Must not appear in production reports. If shown in a demo or evaluation context, display a prominent banner: 'SYNTHETIC DATA — Not Walmart Data. For development/testing use only.'",
+        "in_ui": "Display a red 'SYNTHETIC' badge on every data item. This badge must not be removable by end users.",
+        "in_retrieval_results": "Must be excluded from default retrieval. If a synthetic mode is explicitly enabled, show a prominent disclaimer on every result."
+      },
+      "can_be_cited_as_factual_walmart_information": false,
+      "citation_caveat": "Cannot be cited as factual Walmart information under any circumstances. Must carry visible 'SYNTHETIC' label at all times."
+    },
+    "SIMULATION_ASSUMPTION": {
+      "code": "SIMULATION_ASSUMPTION",
+      "label": "Simulation Assumption",
+      "definition": "An explicitly declared hypothetical input, rule, parameter, or constraint used within an isolated simulation scenario. Examples include a proposed price change percentage, a hypothetical marketing budget allocation, an assumed market expansion cost, or a business rule applied to a what-if analysis. Simulation assumptions have no evidentiary status; they represent a user-defined hypothesis, not an observed Walmart fact.",
+      "allowed_use": [
+        "Input parameters to the simulation service",
+        "What-if scenario comparisons within the simulation module",
+        "Qualitative agent analysis of hypothetical outcomes (clearly labelled)",
+        "Sensitivity analysis inputs"
+      ],
+      "prohibited_use": [
+        "Must NEVER be returned as factual evidence in the evidence section of an Executive Decision Report",
+        "Must NEVER be described as observed Walmart information, estimates, or forecasts",
+        "Must NEVER be mixed with REAL_PUBLIC_DATA without explicit separation and labelling",
+        "Must NEVER mutate or overwrite source records or canonical knowledge-base data",
+        "The simulation sandbox must not have write access to REAL_PUBLIC_DATA storage"
+      ],
+      "required_metadata": [
+        "scenario_id (unique simulation scenario identifier)",
+        "assumption_key (machine-readable name of the assumption)",
+        "assumption_value and unit",
+        "rationale (user-provided justification)",
+        "effective_horizon (time period the assumption applies to)",
+        "business_rule_version (version of the simulation rule set used)",
+        "created_by and created_at",
+        "uncertainty_notes (known unknowns and limitations)"
+      ],
+      "display_requirements": {
+        "in_reports": "Displayed only in the 'Assumptions' and 'Scenario Details' sections of the Executive Decision Report. Must show: 'SIMULATION ASSUMPTION: [value] — [rationale]'. Must never appear in the Evidence and Sources section.",
+        "in_ui": "Display an amber 'ASSUMPTION' badge on every simulation input and output that derives from an assumption. The simulation results panel must carry a persistent banner: 'These results are based on declared assumptions, not observed Walmart data.'",
+        "in_retrieval_results": "Must be excluded from knowledge-base retrieval. Simulation assumptions are accessed only through the simulation service, not through the RAG pipeline."
+      },
+      "can_be_cited_as_factual_walmart_information": false,
+      "citation_caveat": "Cannot be cited as factual Walmart information. Must be labelled as a declared assumption in every context. Must not appear in evidence citations."
+    }
+  },
+  "schema_version_history": [
+    {
+      "version": "1.0.0",
+      "date": "2026-09-07",
+      "author": "InsightEngine project — data-foundation milestone",
+      "changes": "Initial provenance schema definition. Establishes four classes, display requirements, allowed/prohibited uses, and metadata requirements."
+    }
+  ]
+}

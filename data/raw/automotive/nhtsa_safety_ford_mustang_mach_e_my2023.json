@@ -1,0 +1,105 @@
+{
+  "model_query": {
+    "Count": 2,
+    "Message": "Results returned successfully",
+    "Results": [
+      {
+        "VehicleDescription": "2023 Ford Mustang Mach-E BEV SUV AWD",
+        "VehicleId": 17331
+      },
+      {
+        "VehicleDescription": "2023 Ford Mustang Mach-E BEV SUV RWD",
+        "VehicleId": 17330
+      }
+    ]
+  },
+  "detailed_vehicle_ratings": [
+    {
+      "Count": 1,
+      "Message": "Results returned successfully",
+      "Results": [
+        {
+          "OverallRating": "Not Rated",
+          "OverallFrontCrashRating": "Not Rated",
+          "FrontCrashDriversideRating": "Not Rated",
+          "FrontCrashPassengersideRating": "Not Rated",
+          "OverallSideCrashRating": "5",
+          "SideCrashDriversideRating": "5",
+          "SideCrashPassengersideRating": "5",
+          "SideCrashPicture": "https://static.nhtsa.gov/crashTest/images/2023/v14078P039.jpg",
+          "SideCrashVideo": "https://static.nhtsa.gov/crashTest/videos/2023/v14078C013.wmv",
+          "combinedSideBarrierAndPoleRating-Front": "5",
+          "combinedSideBarrierAndPoleRating-Rear": "5",
+          "sideBarrierRating-Overall": "5",
+          "RolloverRating": "5",
+          "RolloverRating2": "Not Rated",
+          "RolloverPossibility": 0.095,
+          "RolloverPossibility2": 0.0,
+          "dynamicTipResult": "No Tip",
+          "SidePoleCrashRating": "5",
+          "SidePolePicture": "https://static.nhtsa.gov/crashTest/images/2023/v14076P039.jpg",
+          "SidePoleVideo": "https://static.nhtsa.gov/crashTest/videos/2023/v14076C013.wmv",
+          "NHTSAElectronicStabilityControl": "Standard",
+          "NHTSAForwardCollisionWarning": "Standard & Optional",
+          "NHTSALaneDepartureWarning": "Standard",
+          "ComplaintsCount": 123,
+          "RecallsCount": 6,
+          "InvestigationCount": 2,
+          "ModelYear": 2023,
+          "Make": "FORD",
+          "Model": "MUSTANG MACH-E BEV",
+          "VehicleDescription": "2023 Ford Mustang Mach-E BEV SUV RWD",
+          "VehicleId": 17330
+        }
+      ]
+    },
+    {
+      "Count": 1,
+      "Message": "Results returned successfully",
+      "Results": [
+        {
+          "OverallRating": "Not Rated",
+          "OverallFrontCrashRating": "Not Rated",
+          "FrontCrashDriversideRating": "Not Rated",
+          "FrontCrashPassengersideRating": "Not Rated",
+          "OverallSideCrashRating": "5",
+          "SideCrashDriversideRating": "5",
+          "SideCrashPassengersideRating": "5",
+          "SideCrashPicture": "https://static.nhtsa.gov/crashTest/images/2023/v14078P039.jpg",
+          "SideCrashVideo": "https://static.nhtsa.gov/crashTest/videos/2023/v14078C013.wmv",
+          "combinedSideBarrierAndPoleRating-Front": "5",
+          "combinedSideBarrierAndPoleRating-Rear": "5",
+          "sideBarrierRating-Overall": "5",
+          "RolloverRating": "5",
+          "RolloverRating2": "Not Rated",
+          "RolloverPossibility": 0.086,
+          "RolloverPossibility2": 0.0,
+          "dynamicTipResult": "No Tip",
+          "SidePoleCrashRating": "5",
+          "SidePolePicture": "https://static.nhtsa.gov/crashTest/images/2023/v14076P039.jpg",
+          "SidePoleVideo": "https://static.nhtsa.gov/crashTest/videos/2023/v14076C013.wmv",
+          "NHTSAElectronicStabilityControl": "Standard",
+          "NHTSAForwardCollisionWarning": "Standard & Optional",
+          "NHTSALaneDepartureWarning": "Standard",
+          "ComplaintsCount": 123,
+          "RecallsCount": 6,
+          "InvestigationCount": 2,
+          "ModelYear": 2023,
+          "Make": "FORD",
+          "Model": "MUSTANG MACH-E BEV",
+          "VehicleDescription": "2023 Ford Mustang Mach-E BEV SUV AWD",
+          "VehicleId": 17331
+        }
+      ]
+    }
+  ],
+  "query_metadata": {
+    "make": "ford",
+    "model": "MUSTANG MACH-E BEV",
+    "modelYear": 2023,
+    "vehicle_ids": [
+      17330,
+      17331
+    ]
+  }
+}

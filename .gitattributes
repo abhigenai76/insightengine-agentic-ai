@@ -1,0 +1,53 @@
+# ==============================================================================
+# InsightEngine — Cross-Platform Git Attributes
+# ==============================================================================
+
+# Default text handling
+* text=auto eol=lf
+
+# Python, Web, Config & Documentation (LF across Windows/macOS/Linux)
+*.py text eol=lf
+*.pyi text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.ini text eol=lf
+*.mako text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.svg text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+.env.example text eol=lf
+
+# Windows scripts
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Protect immutable raw automotive source artifacts from any EOL conversion
+# (Required so SHA-256 checksums and exact byte sizes match manifest.json)
+data/raw/automotive/** -text
+data/raw/** -text
+
+# Binary formats (prevent text diffing or EOL conversion)
+*.pdf binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary

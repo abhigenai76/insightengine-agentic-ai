@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0.0",
+  "project": "InsightEngine: An Enterprise Decision Intelligence Platform using Agentic AI and RAG",
+  "audit_timestamp": "2026-09-10T12:00:00+05:30",
+  "status": "PASS",
+  "synthetic_data_status": "NO SYNTHETIC DATA IS CURRENTLY INGESTED.",
+  "synthetic_data_assessment": {
+    "synthetic_data_used": false,
+    "conclusion": "NO SYNTHETIC DATA IS CURRENTLY INGESTED.",
+    "total_synthetic_records": 0,
+    "total_synthetic_documents": 0,
+    "total_synthetic_chunks": 0,
+    "total_synthetic_vectors": 0,
+    "note": "The current Knowledge Base consists strictly of verified public source data from the official SEC Form 10-K filing of Walmart Inc. No artificial or mock production records exist in PostgreSQL or Qdrant."
+  },
+  "provenance_classifications": {
+    "REAL_PUBLIC_DATA": {
+      "definition": "Published public source data retained with publisher, publication date, retrieval date, source URL, and license terms.",
+      "sources_count": 1,
+      "source_documents_count": 1,
+      "document_chunks_count": 14549,
+      "qdrant_points_count": 14549,
+      "structured_records_count": 0
+    },
+    "DERIVED_DATA": {
+      "definition": "Reproducible deterministic calculation or transformation of public source data with stored formula and source lineage.",
+      "sources_count": 0,
+      "source_documents_count": 0,
+      "document_chunks_count": 0,
+      "qdrant_points_count": 0,
+      "structured_records_count": 0
+    },
+    "SYNTHETIC_DATA": {
+      "definition": "Artificial data used strictly for isolated unit tests or demos; must never be presented as observed Walmart internal data.",
+      "sources_count": 0,
+      "source_documents_count": 0,
+      "document_chunks_count": 0,
+      "qdrant_points_count": 0,
+      "structured_records_count": 0
+    },
+    "SIMULATION_ASSUMPTION": {
+      "definition": "Explicit hypothetical input or parameter used within isolated scenario simulations; must never mutate knowledge base sources.",
+      "sources_count": 0,
+      "source_documents_count": 0,
+      "document_chunks_count": 0,
+      "qdrant_points_count": 0,
+      "structured_records_count": 0
+    }
+  },
+  "infrastructure": {
+    "postgresql": {
+      "database_name": "insightengine",
+      "host": "localhost:5432",
+      "status": "CONNECTED",
+      "tables": {
+        "sources": 1,
+        "source_documents": 1,
+        "document_chunks": 14549,
+        "document_chunks_with_vector_id": 14549,
+        "document_chunks_with_content_hash": 14549,
+        "ingestion_runs": 1,
+        "provenance_records": 0,
+        "products": 0,
+        "stores": 0,
+        "sales": 0,
+        "prices": 0,
+        "calendar_events": 0,
+        "reviews": 0,
+        "financial_metrics": 0,
+        "competitors": 0,
+        "market_documents": 0
+      }
+    },
+    "qdrant": {
+      "collection_name": "walmart_knowledge_base",
+      "host": "localhost:6333",
+      "status": "CONNECTED",
+      "points_count": 14549,
+      "vector_dimension": 768,
+      "distance_metric": "Cosine",
+      "embedding_provider": "gemini",
+      "embedding_model": "gemini-embedding-2"
+    }
+  },
+  "actual_ingested_sources": [
+    {
+      "source_id": "WMT-SEC-10K-FY2024",
+      "source_name": "Walmart FY2024 Annual Report (Form 10-K)",
+      "dataset_or_document": "Annual Report / Form 10-K",
+      "publisher": "U.S. Securities and Exchange Commission (SEC) / Walmart Inc.",
+      "publication_date": "2024-03-20",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000104169&type=10-K&dateb=&owner=include&count=10",
+      "local_file_path": "data/raw/company/walmartannualreport2024.pdf",
+      "raw_file_sha256": "2e044aa4fba9a18586b3de4e6b7e2281c4ed99a1ee09bb44179be8df5a18994c",
+      "data_type": "PDF / Unstructured Financial & Narrative Document",
+      "domain": "company",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "is_synthetic": false,
+      "present_in_postgresql": true,
+      "present_in_qdrant": true,
+      "documents_count": 1,
+      "document_id": "DOC-WMT-SEC-10K-FY2024",
+      "page_count": 100,
+      "chunks_count": 14549,
+      "ingestion_evidence": {
+        "total_chunks_processed": 14549,
+        "existing_chunks_skipped": 10020,
+        "existing_vectors_reused": 271,
+        "intra_document_duplicates": 279,
+        "unique_chunks_embedded_gemini": 3979,
+        "chunks_indexed_qdrant": 4529,
+        "ingestion_run_id": "RUN-WMT-SEC-10K-FY2024-1789020414-87b768",
+        "ingestion_run_status": "COMPLETED"
+      }
+    }
+  ],
+  "planned_sources_inventory": [
+    {
+      "source_id": "WMT-IR-PRESS-Q4FY2024",
+      "source_name": "Walmart Q4 FY2024 Earnings Press Release",
+      "domain": "finance",
+      "provenance_class": "REAL_PUBLIC_DATA",
+      "status": "PLANNED_NOT_YET_INGESTED",
+      "actual_data_present": false
+    },
+    {
+      "source_id": "WMT-SEC-EDGAR-HUB",
+      "source_name": "Walmart SEC EDGAR Filings Hub",
+      "domain": "finance",
+      "provenance_class": "REAL_PUBLIC_DATA",
+      "status": "REFERENCE_INDEX",
+      "actual_data_present": false
+    },
+    {
+      "source_id": "WMT-SEC-10Q-Q3FY2025",
+      "source_name": "Walmart Q3 FY2025 Form 10-Q",
+      "domain": "finance",
+      "provenance_class": "REAL_PUBLIC_DATA",
+      "status": "PLANNED_NOT_YET_INGESTED",
+      "actual_data_present": false
+    },
+    {
+      "source_id": "WMT-IR-ANNUAL-REPORT-PAGE",
+      "source_name": "Walmart Investor Relations — Annual Reports Page",
+      "domain": "company",
+      "provenance_class": "REAL_PUBLIC_DATA",
+      "status": "REFERENCE_INDEX",
+      "actual_data_present": false
+    },
+    {
+      "source_id": "WMT-ESG-FY2024",
+      "source_name": "Walmart FY2024 Environmental Social Governance (ESG) Report",
+      "domain": "company",
+      "provenance_class": "REAL_PUBLIC_DATA",
+      "status": "PLANNED_NOT_YET_INGESTED",
+      "actual_data_present": false
+    },
+    {
+      "source_id": "M5-KAGGLE-DATASET",
+      "source_name": "M5 Forecasting Competition Dataset (Walmart Historical Sales)",
+      "domain": "sales",
+      "provenance_class": "REAL_PUBLIC_DATA",
+      "status": "PENDING_TERMS_REVIEW",
+      "actual_data_present": false,
+      "notes": "Historical benchmark data (2011-2016); strictly non-operational"
+    },
+    {
+      "source_id": "US-CENSUS-MRTS",
+      "source_name": "U.S. Census Bureau Monthly Retail Trade Survey (MRTS)",
+      "domain": "market",
+      "provenance_class": "REAL_PUBLIC_DATA",
+      "status": "PLANNED_NOT_YET_INGESTED",
+      "actual_data_present": false
+    },
+    {
+      "source_id": "BLS-CPI-ALL-ITEMS",
+      "source_name": "U.S. Bureau of Labor Statistics — Consumer Price Index",
+      "domain": "market",
+      "provenance_class": "REAL_PUBLIC_DATA",
+      "status": "PLANNED_NOT_YET_INGESTED",
+      "actual_data_present": false
+    },
+    {
+      "source_id": "WMT-DEF14A-FY2024",
+      "source_name": "Walmart FY2024 Proxy Statement (DEF 14A)",
+      "domain": "company",
+      "provenance_class": "REAL_PUBLIC_DATA",
+      "status": "PLANNED_NOT_YET_INGESTED",
+      "actual_data_present": false
+    }
+  ]
+}

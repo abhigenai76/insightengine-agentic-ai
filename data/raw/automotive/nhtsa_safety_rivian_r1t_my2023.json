@@ -1,0 +1,57 @@
+{
+  "model_query": {
+    "Count": 1,
+    "Message": "Results returned successfully",
+    "Results": [
+      {
+        "VehicleDescription": "2023 Rivian R1T PU/CC AWD",
+        "VehicleId": 18812
+      }
+    ]
+  },
+  "detailed_vehicle_ratings": [
+    {
+      "Count": 1,
+      "Message": "Results returned successfully",
+      "Results": [
+        {
+          "OverallRating": "Not Rated",
+          "OverallFrontCrashRating": "Not Rated",
+          "FrontCrashDriversideRating": "Not Rated",
+          "FrontCrashPassengersideRating": "Not Rated",
+          "OverallSideCrashRating": "Not Rated",
+          "SideCrashDriversideRating": "Not Rated",
+          "SideCrashPassengersideRating": "Not Rated",
+          "combinedSideBarrierAndPoleRating-Front": "Not Rated",
+          "combinedSideBarrierAndPoleRating-Rear": "Not Rated",
+          "sideBarrierRating-Overall": "Not Rated",
+          "RolloverRating": "Not Rated",
+          "RolloverRating2": "Not Rated",
+          "RolloverPossibility": 0.0,
+          "RolloverPossibility2": 0.0,
+          "dynamicTipResult": " ",
+          "SidePoleCrashRating": "Not Rated",
+          "NHTSAElectronicStabilityControl": "Standard",
+          "NHTSAForwardCollisionWarning": "Standard",
+          "NHTSALaneDepartureWarning": "Standard",
+          "ComplaintsCount": 38,
+          "RecallsCount": 8,
+          "InvestigationCount": 1,
+          "ModelYear": 2023,
+          "Make": "RIVIAN",
+          "Model": "R1T",
+          "VehicleDescription": "2023 Rivian R1T PU/CC AWD",
+          "VehicleId": 18812
+        }
+      ]
+    }
+  ],
+  "query_metadata": {
+    "make": "rivian",
+    "model": "R1T",
+    "modelYear": 2023,
+    "vehicle_ids": [
+      18812
+    ]
+  }
+}

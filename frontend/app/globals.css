@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+/* ─── InsightEngine Approved Design System ────────────────────────────── */
+/* Dark Editorial Enterprise + Strategic Intelligence + Premium Business  */
+
+:root {
+  /* Deep charcoal / navy-black palette */
+  --ie-bg-base:        #071019;
+  --ie-bg-surface:     #0A111A;
+  --ie-bg-panel:       #0E1722;
+  --ie-bg-elevated:    #121D2B;
+  --ie-bg-focused:     #172638;
+  --ie-bg-input:       #09121c;
+
+  /* Thin muted blue-gray borders & hairline rules */
+  --ie-border-subtle:  rgba(255, 255, 255, 0.07);
+  --ie-border-medium:  rgba(255, 255, 255, 0.12);
+  --ie-border-accent:  rgba(6, 182, 212, 0.35);
+
+  /* Restrained Cool Cyan / Blue Accent */
+  --ie-cyan:           #06b6d4;
+  --ie-cyan-light:     #22d3ee;
+  --ie-cyan-muted:     rgba(6, 182, 212, 0.12);
+  --ie-blue:           #0ea5e9;
+  --ie-blue-accent:    #38bdf8;
+  --ie-teal:           #14b8a6;
+
+  /* Strict Semantic Statuses */
+  --ie-success:        #10b981;
+  --ie-success-muted:  rgba(16, 185, 129, 0.12);
+  --ie-warning:        #f59e0b;
+  --ie-warning-muted:  rgba(245, 158, 11, 0.12);
+  --ie-danger:         #ef4444;
+  --ie-danger-muted:   rgba(239, 68, 68, 0.12);
+
+  /* Editorial & Interface Typography Hierarchy */
+  --ie-text-heading:   #f8fafc;
+  --ie-text-primary:   #e2e8f0;
+  --ie-text-secondary: #94a3b8;
+  --ie-text-muted:     #64748b;
+  --ie-text-dim:       #475569;
+}
+
+@theme inline {
+  --color-background: var(--ie-bg-base);
+  --color-foreground: var(--ie-text-primary);
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #071019;
+}
+
+body {
+  background: var(--ie-bg-base);
+  color: var(--ie-text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  min-height: 100dvh;
+  font-size: 13px;
+}
+
+/* ─── Scrollbars ─────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.10);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* ─── Focus Rings ────────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 1.5px solid var(--ie-cyan);
+  outline-offset: 1px;
+}
+
+/* ─── Code and Monospace ─────────────────────────────────────────────── */
+code, pre {
+  font-family: var(--font-mono);
+}
+
+/* ─── Dark Editorial Utilities ───────────────────────────────────────── */
+.rule-thin {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.rule-highlight {
+  border-color: rgba(6, 182, 212, 0.25);
+}
+
+.text-cyan-accent {
+  color: #06b6d4;
+}
+
+.bg-surface-base {
+  background-color: #071019;
+}
+
+.bg-surface-elevated {
+  background-color: #0A111A;
+}
+
+.bg-surface-panel {
+  background-color: #0E1722;
+}

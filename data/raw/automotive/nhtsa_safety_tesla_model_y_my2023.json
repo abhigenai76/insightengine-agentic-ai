@@ -1,0 +1,63 @@
+{
+  "model_query": {
+    "Count": 1,
+    "Message": "Results returned successfully",
+    "Results": [
+      {
+        "VehicleDescription": "2023 Tesla Model Y (All Variants) SUV AWD Early Release",
+        "VehicleId": 19946
+      }
+    ]
+  },
+  "detailed_vehicle_ratings": [
+    {
+      "Count": 1,
+      "Message": "Results returned successfully",
+      "Results": [
+        {
+          "OverallRating": "5",
+          "OverallFrontCrashRating": "5",
+          "FrontCrashDriversideRating": "5",
+          "FrontCrashPassengersideRating": "5",
+          "FrontCrashPicture": "https://static.nhtsa.gov/crashTest/images/2023/v11288P127.jpg",
+          "FrontCrashVideo": "https://static.nhtsa.gov/crashTest/videos/2023/v11288C019.mp4",
+          "OverallSideCrashRating": "5",
+          "SideCrashDriversideRating": "5",
+          "SideCrashPassengersideRating": "5",
+          "SideCrashPicture": "https://static.nhtsa.gov/crashTest/images/2023/v11292P148.jpg",
+          "SideCrashVideo": "https://static.nhtsa.gov/crashTest/videos/2023/v11292C012.mp4",
+          "combinedSideBarrierAndPoleRating-Front": "5",
+          "combinedSideBarrierAndPoleRating-Rear": "5",
+          "sideBarrierRating-Overall": "5",
+          "RolloverRating": "5",
+          "RolloverRating2": "Not Rated",
+          "RolloverPossibility": 0.079,
+          "RolloverPossibility2": 0.0,
+          "dynamicTipResult": "No Tip",
+          "SidePoleCrashRating": "5",
+          "SidePolePicture": "https://static.nhtsa.gov/crashTest/images/2023/v11294P114.jpg",
+          "SidePoleVideo": "https://static.nhtsa.gov/crashTest/videos/2023/v11294C013.mp4",
+          "NHTSAElectronicStabilityControl": "Standard",
+          "NHTSAForwardCollisionWarning": "Standard",
+          "NHTSALaneDepartureWarning": "Standard",
+          "ComplaintsCount": 1171,
+          "RecallsCount": 17,
+          "InvestigationCount": 14,
+          "ModelYear": 2023,
+          "Make": "TESLA",
+          "Model": "MODEL Y (All Variants)",
+          "VehicleDescription": "2023 Tesla Model Y (All Variants) SUV AWD Early Release",
+          "VehicleId": 19946
+        }
+      ]
+    }
+  ],
+  "query_metadata": {
+    "make": "tesla",
+    "model": "MODEL Y (All Variants)",
+    "modelYear": 2023,
+    "vehicle_ids": [
+      19946
+    ]
+  }
+}

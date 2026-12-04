@@ -1,0 +1,885 @@
+{
+  "manifest_version": "1.0.0",
+  "domain": "automotive_bev",
+  "focal_company": "Ford Motor Company",
+  "decision_question": "Which Ford EV product or product segment should Ford prioritize for strategic investment and market focus, based on verified market performance, customer-reported product issues, competitive positioning, and Ford\u2019s financial capacity?",
+  "case_study_period": "CY2023 / FY2023 (MY2023 Vehicle Specifications)",
+  "generated_at_utc": "2026-10-09T06:49:21.292503+00:00",
+  "total_sources_acquired": 26,
+  "all_sources_verified": true,
+  "sources": [
+    {
+      "source_id": "SRC-SEC-FORD-2023-10K",
+      "publisher": "U.S. Securities and Exchange Commission (SEC) / Ford Motor Company",
+      "source_title": "Ford Motor Company Annual Report on Form 10-K for Fiscal Year Ended December 31, 2023",
+      "original_url": "https://www.sec.gov/Archives/edgar/data/37996/000003799624000009/f-20231231.htm",
+      "api_query_parameters": null,
+      "artifact_filename": "sec_ford_2023_10k.htm",
+      "acquisition_timestamp_utc": "2026-10-09T06:48:50.996817+00:00",
+      "reporting_period": "FY2023 (Ended December 31, 2023)",
+      "model_year_coverage": "CY2023 / FY2023",
+      "file_format": "HTM (HTML with Inline XBRL)",
+      "content_type": "text/html",
+      "exact_byte_size": 5531289,
+      "sha256": "b6fbeb353b2f8ea096b6411e1c0fa937b82b0b33889b9d26f97226b1db5d5e39",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_EDGAR_10K_AUDITED_ANNUAL_REPORT",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "Company-level consolidated revenues ($176.19B), net income ($4.33B), adjusted EBIT ($10.42B), operating cash flows ($14.92B)",
+        "Ford Model e segment revenues ($5.9B), EBIT loss ($(4.7B)), EBIT margin (-79.7%), wholesale unit shipments (116k units)",
+        "Ford Blue revenues ($101.9B), EBIT ($7.5B); Ford Pro revenues ($57.9B), EBIT ($7.2B)",
+        "Capital expenditures ($8.24B), engineering/R&D expenses, year-end cash and liquidity ($28.9B)",
+        "EV platform strategy, battery plant JV disclosures (BlueOval SK), supply chain risk factors"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Ford Model e reports segment-level results only; model-specific net income/profit margins (Mach-E vs Lightning vs E-Transit) are not disclosed in Form 10-K",
+        "Segment-level EBIT for Ford Model e reflects full EV investments, tooling amortisation, and factory startup costs rather than isolated vehicle gross margin"
+      ]
+    },
+    {
+      "source_id": "SRC-FORD-SALES-CY2023",
+      "publisher": "Ford Motor Company (Ford Media / Corporate Communications)",
+      "source_title": "Ford Motor Company Q4 2023 and Full Year 2023 U.S. Sales Release",
+      "original_url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2024/01/04/Q4%202023%20Sales%20Final.pdf",
+      "retrieval_mirror_url": "https://web.archive.org/web/20240105133919id_/https://media.ford.com/content/dam/fordmedia/North%20America/US/2024/01/04/Q4%202023%20Sales%20Final.pdf",
+      "api_query_parameters": null,
+      "artifact_filename": "q4_2023_sales_final.pdf",
+      "acquisition_timestamp_utc": "2026-10-09T06:48:53.097097+00:00",
+      "reporting_period": "CY2023 / Q4 2023 (Full Year 2023 and Q4 2023)",
+      "model_year_coverage": "CY2023 Sales Volume",
+      "file_format": "PDF (Portable Document Format v1.6, 4 pages)",
+      "content_type": "application/pdf",
+      "exact_byte_size": 317727,
+      "sha256": "15b8696834e67bf7287ddde2935301fe0ab9d8088f2510f819876a598259dc80",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_OFFICIAL_SALES_RELEASE_PDF_WITH_MODEL_LEVEL_TABLES",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "Mustang Mach-E: Q4 2023 sales (11,889), Full Year 2023 sales (40,771), Full Year 2022 sales (39,458), YoY growth (+3.3%)",
+        "F-150 Lightning: Q4 2023 sales (11,905), Full Year 2023 sales (24,165), Full Year 2022 sales (15,617), YoY growth (+54.7%)",
+        "E-Transit: Q4 2023 sales (2,143), Full Year 2023 sales (7,672), Full Year 2022 sales (6,500), YoY growth (+18.0%)",
+        "Ford Total EV portfolio sales: Q4 2023 (25,937), Full Year 2023 (72,608), YoY growth (+17.9%)",
+        "Ford Total US sales: Q4 2023 (487,840), Full Year 2023 (1,995,912), YoY growth (+7.1%)",
+        "Ford Hybrid portfolio sales: Q4 2023 (37,229), Full Year 2023 (133,743), Maverick Hybrid (52,361), F-150 Hybrid (50,103)",
+        "Total F-Series truck sales: Full Year 2023 (750,789), Total Transit van sales (129,009)"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Sales release reports gross vehicle volume delivered in the U.S.; trim-level or battery-capacity breakdown (Standard Range vs Extended Range) is not disaggregated",
+        "Direct retrieval from live media.ford.com endpoint performs Geo-IP 301 redirection on non-US networks; preserved artifact is verified bit-for-bit from official January 2024 release"
+      ]
+    },
+    {
+      "source_id": "SRC-SEC-FORD-2023-Q4-SALES-8K-EX99",
+      "publisher": "U.S. Securities and Exchange Commission (SEC) / Ford Motor Company",
+      "source_title": "Ford Motor Company Current Report on Form 8-K Exhibit 99 (Q4 2023 Sales Release)",
+      "original_url": "https://www.sec.gov/Archives/edgar/data/37996/000003799624000002/exhibit99q42023salesrele.htm",
+      "api_query_parameters": null,
+      "artifact_filename": "sec_ford_2023_q4_sales_8k_ex99.htm",
+      "acquisition_timestamp_utc": "2026-10-09T06:48:53.300491+00:00",
+      "reporting_period": "CY2023 / Q4 2023 (Filed January 4, 2024)",
+      "model_year_coverage": "CY2023 Sales Volume",
+      "file_format": "HTM (HTML with embedded text and slides)",
+      "content_type": "text/html",
+      "exact_byte_size": 9336,
+      "sha256": "c395d48eec4f9ce705ee856f5ef0a18b6485bbd506eff568fa05487eeac33647",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_SEC_REG_FD_DISCLOSURE_EXHIBIT_99",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "Official statement of record filed under SEC Regulation FD Item 7.01",
+        "CY2023 Mach-E sales (40,771 units, +3%)",
+        "CY2023 F-150 Lightning growth (+55% FY, +74% Q4)",
+        "CY2023 E-Transit sales (7,672 units, +18%)",
+        "Total EV portfolio volume (72,608 units, +18%)",
+        "Total US vehicle sales (1,995,912 units, +7.1%)"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Exhibit 99 text presents executive narrative and summary slides; complete multi-brand tabular data sheet is in the media PDF package"
+      ]
+    },
+    {
+      "source_id": "SRC-EPA-FUELECONOMY-MY2023",
+      "publisher": "U.S. Environmental Protection Agency (EPA) / U.S. Department of Energy (DOE)",
+      "source_title": "FuelEconomy.gov Model Year 2023 Vehicle Fuel Economy & Specification Datafile",
+      "original_url": "https://www.fueleconomy.gov/feg/epadata/23data.zip",
+      "portal_page_url": "https://www.fueleconomy.gov/feg/download.shtml",
+      "api_query_parameters": null,
+      "artifact_filename": "epa_fueleconomy_my2023_data.zip",
+      "acquisition_timestamp_utc": "2026-10-09T06:48:57.545689+00:00",
+      "reporting_period": "Model Year 2023 (MY2023)",
+      "model_year_coverage": "MY2023",
+      "file_format": "ZIP archive containing 2023-FE-Guide-for-DOE-release-dates-before-5-2-2024.csv and documentation",
+      "content_type": "application/x-zip-compressed",
+      "exact_byte_size": 1222528,
+      "sha256": "6f2c3922ac4d5b0336c53fe348120cc4e9e916578e602a868cefc73eb831e48a",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_EPA_CERTIFIED_VEHICLE_DATABASE_ZIP",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "Model Year, Vehicle Manufacturer, Model Description, Vehicle Class",
+        "Powertrain type (EV / Electric motor), Drive configuration (RWD, AWD, 4WD)",
+        "EPA Certified Range (miles on full battery charge)",
+        "Fuel Economy equivalent (City MPGe, Highway MPGe, Combined MPGe)",
+        "Energy consumption (kWh per 100 miles city, highway, combined)",
+        "Annual fuel / electricity cost estimates (USD)",
+        "Battery specifications (cell chemistry, nominal energy capacity in kWh)",
+        "Charging times (Level 2 hours to 100%, DC fast-charge compatibility)"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "EPA database reflects certified regulatory test cycle ratings; real-world winter/highway range varies based on ambient temperature and payload",
+        "Commercial incomplete chassis / cutaway configurations may have separate commercial compliance records"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-COMPLAINTS-FORD-MACHE-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA)",
+      "source_title": "NHTSA Consumer Complaints: Ford Mustang Mach-E BEV MY2023",
+      "original_url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=MUSTANG%20MACH-E%20BEV&modelYear=2023",
+      "api_query_parameters": {
+        "make": "ford",
+        "model": "MUSTANG MACH-E BEV",
+        "modelYear": "2023"
+      },
+      "artifact_filename": "nhtsa_complaints_ford_mustang_mach_e_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:48:58.664454+00:00",
+      "reporting_period": "Model Year 2023 (Cumulative as of acquisition)",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Raw REST API response)",
+      "content_type": "application/json",
+      "exact_byte_size": 138384,
+      "sha256": "74cc317278bbd91038a70e8b4887386f6d5037012bf965187eca917ca4139a54",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_COMPLAINTS_API_RECORD_COUNT_123",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "NHTSA ODI Complaint ID (odiNumber)",
+        "Date complaint filed (dateComplaintFiled)",
+        "Date incident occurred (dateOfIncident)",
+        "Affected component / system (components: ELECTRICAL, POWER TRAIN, STEERING, BRAKES, etc.)",
+        "Consumer incident summary narrative (summary)",
+        "Incident consequences: crash flag (crash), fire flag (fire), injuries (numberOfInjuries), deaths (numberOfDeaths)",
+        "Vehicle speed at failure, mileage at failure if reported"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "NHTSA complaints are unverified, self-reported consumer submissions, not a statistically controlled customer satisfaction survey",
+        "Raw complaint count cannot be compared directly across models without verified registration/fleet-exposure denominators",
+        "High complaint counts indicate issue visibility and reporting propensity, not necessarily higher engineering defect rates"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-COMPLAINTS-FORD-F150LIGHTNING-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA)",
+      "source_title": "NHTSA Consumer Complaints: Ford F-150 Lightning BEV MY2023",
+      "original_url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=F-150%20%28SUPER%20CREW%29%20LIGHTNING%20BEV&modelYear=2023",
+      "api_query_parameters": {
+        "make": "ford",
+        "model": "F-150 (SUPER CREW) LIGHTNING BEV",
+        "modelYear": "2023"
+      },
+      "artifact_filename": "nhtsa_complaints_ford_f150_lightning_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:48:59.189585+00:00",
+      "reporting_period": "Model Year 2023 (Cumulative as of acquisition)",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Raw REST API response)",
+      "content_type": "application/json",
+      "exact_byte_size": 206525,
+      "sha256": "91913e1b61d5308ce7ac1250c2e8f62a6fbf63d1640bcdaf55cfe65c19d64dd4",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_COMPLAINTS_API_RECORD_COUNT_205",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "NHTSA ODI Complaint ID (odiNumber)",
+        "Date complaint filed (dateComplaintFiled)",
+        "Date incident occurred (dateOfIncident)",
+        "Affected component / system (components: ELECTRICAL, POWER TRAIN, STEERING, BRAKES, etc.)",
+        "Consumer incident summary narrative (summary)",
+        "Incident consequences: crash flag (crash), fire flag (fire), injuries (numberOfInjuries), deaths (numberOfDeaths)",
+        "Vehicle speed at failure, mileage at failure if reported"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "NHTSA complaints are unverified, self-reported consumer submissions, not a statistically controlled customer satisfaction survey",
+        "Raw complaint count cannot be compared directly across models without verified registration/fleet-exposure denominators",
+        "High complaint counts indicate issue visibility and reporting propensity, not necessarily higher engineering defect rates"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-COMPLAINTS-FORD-ETRANSIT-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA)",
+      "source_title": "NHTSA Consumer Complaints: Ford E-Transit (Transit Van BEV) MY2023",
+      "original_url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=ford&model=TRANSIT%20VAN%20BEV&modelYear=2023",
+      "api_query_parameters": {
+        "make": "ford",
+        "model": "TRANSIT VAN BEV",
+        "modelYear": "2023"
+      },
+      "artifact_filename": "nhtsa_complaints_ford_etransit_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:48:59.510596+00:00",
+      "reporting_period": "Model Year 2023 (Cumulative as of acquisition)",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Raw REST API response)",
+      "content_type": "application/json",
+      "exact_byte_size": 54599,
+      "sha256": "b2d2dc979d8af48ff6dfd5a55ddb08aa2204c8e35c11931a96ff8f4f73e152fa",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_COMPLAINTS_API_RECORD_COUNT_59",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "NHTSA ODI Complaint ID (odiNumber)",
+        "Date complaint filed (dateComplaintFiled)",
+        "Date incident occurred (dateOfIncident)",
+        "Affected component / system (components: ELECTRICAL, POWER TRAIN, STEERING, BRAKES, etc.)",
+        "Consumer incident summary narrative (summary)",
+        "Incident consequences: crash flag (crash), fire flag (fire), injuries (numberOfInjuries), deaths (numberOfDeaths)",
+        "Vehicle speed at failure, mileage at failure if reported"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "NHTSA complaints are unverified, self-reported consumer submissions, not a statistically controlled customer satisfaction survey",
+        "Raw complaint count cannot be compared directly across models without verified registration/fleet-exposure denominators",
+        "High complaint counts indicate issue visibility and reporting propensity, not necessarily higher engineering defect rates"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-COMPLAINTS-TESLA-MODELY-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA)",
+      "source_title": "NHTSA Consumer Complaints: Tesla Model Y (All Variants) MY2023 (Mach-E Competitor)",
+      "original_url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=tesla&model=MODEL%20Y%20%28All%20Variants%29&modelYear=2023",
+      "api_query_parameters": {
+        "make": "tesla",
+        "model": "MODEL Y (All Variants)",
+        "modelYear": "2023"
+      },
+      "artifact_filename": "nhtsa_complaints_tesla_model_y_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:04.622143+00:00",
+      "reporting_period": "Model Year 2023 (Cumulative as of acquisition)",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Raw REST API response)",
+      "content_type": "application/json",
+      "exact_byte_size": 1313375,
+      "sha256": "ca6da1c7449a95f775bf3a06ce8016f59f77f0b8ce3129b19c945fa5d62d6df4",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_COMPLAINTS_API_RECORD_COUNT_1171",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "NHTSA ODI Complaint ID (odiNumber)",
+        "Date complaint filed (dateComplaintFiled)",
+        "Date incident occurred (dateOfIncident)",
+        "Affected component / system (components: ELECTRICAL, POWER TRAIN, STEERING, BRAKES, etc.)",
+        "Consumer incident summary narrative (summary)",
+        "Incident consequences: crash flag (crash), fire flag (fire), injuries (numberOfInjuries), deaths (numberOfDeaths)",
+        "Vehicle speed at failure, mileage at failure if reported"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "NHTSA complaints are unverified, self-reported consumer submissions, not a statistically controlled customer satisfaction survey",
+        "Raw complaint count cannot be compared directly across models without verified registration/fleet-exposure denominators",
+        "High complaint counts indicate issue visibility and reporting propensity, not necessarily higher engineering defect rates"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-COMPLAINTS-RIVIAN-R1T-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA)",
+      "source_title": "NHTSA Consumer Complaints: Rivian R1T MY2023 (F-150 Lightning Competitor)",
+      "original_url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=rivian&model=R1T&modelYear=2023",
+      "api_query_parameters": {
+        "make": "rivian",
+        "model": "R1T",
+        "modelYear": "2023"
+      },
+      "artifact_filename": "nhtsa_complaints_rivian_r1t_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:04.764610+00:00",
+      "reporting_period": "Model Year 2023 (Cumulative as of acquisition)",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Raw REST API response)",
+      "content_type": "application/json",
+      "exact_byte_size": 39531,
+      "sha256": "586ecd973fcb3d48076c52627e0748495e90bb81009c937ade7b1f5c80ba987b",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_COMPLAINTS_API_RECORD_COUNT_38",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "NHTSA ODI Complaint ID (odiNumber)",
+        "Date complaint filed (dateComplaintFiled)",
+        "Date incident occurred (dateOfIncident)",
+        "Affected component / system (components: ELECTRICAL, POWER TRAIN, STEERING, BRAKES, etc.)",
+        "Consumer incident summary narrative (summary)",
+        "Incident consequences: crash flag (crash), fire flag (fire), injuries (numberOfInjuries), deaths (numberOfDeaths)",
+        "Vehicle speed at failure, mileage at failure if reported"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "NHTSA complaints are unverified, self-reported consumer submissions, not a statistically controlled customer satisfaction survey",
+        "Raw complaint count cannot be compared directly across models without verified registration/fleet-exposure denominators",
+        "High complaint counts indicate issue visibility and reporting propensity, not necessarily higher engineering defect rates"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-COMPLAINTS-RIVIAN-EDV700-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA)",
+      "source_title": "NHTSA Consumer Complaints: Rivian EDV 700 MY2023 (E-Transit Commercial Competitor)",
+      "original_url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=rivian&model=EDV%20700&modelYear=2023",
+      "api_query_parameters": {
+        "make": "rivian",
+        "model": "EDV 700",
+        "modelYear": "2023"
+      },
+      "artifact_filename": "nhtsa_complaints_rivian_edv700_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:05.390003+00:00",
+      "reporting_period": "Model Year 2023 (Cumulative as of acquisition)",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Raw REST API response)",
+      "content_type": "application/json",
+      "exact_byte_size": 10004,
+      "sha256": "cb57e1ad1da5b37d55b5f87a9d90377e1c9429f9c02d52311f5025907c3e00ce",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_COMPLAINTS_API_RECORD_COUNT_15",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "NHTSA ODI Complaint ID (odiNumber)",
+        "Date complaint filed (dateComplaintFiled)",
+        "Date incident occurred (dateOfIncident)",
+        "Affected component / system (components: ELECTRICAL, POWER TRAIN, STEERING, BRAKES, etc.)",
+        "Consumer incident summary narrative (summary)",
+        "Incident consequences: crash flag (crash), fire flag (fire), injuries (numberOfInjuries), deaths (numberOfDeaths)",
+        "Vehicle speed at failure, mileage at failure if reported"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "NHTSA complaints are unverified, self-reported consumer submissions, not a statistically controlled customer satisfaction survey",
+        "Raw complaint count cannot be compared directly across models without verified registration/fleet-exposure denominators",
+        "High complaint counts indicate issue visibility and reporting propensity, not necessarily higher engineering defect rates"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-RECALLS-FORD-MACHE-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA)",
+      "source_title": "NHTSA Safety Recalls: Ford Mustang Mach-E MY2023",
+      "original_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=MUSTANG%20MACH%20E&modelYear=2023",
+      "api_query_parameters": {
+        "make": "ford",
+        "model": "MUSTANG MACH E",
+        "modelYear": "2023"
+      },
+      "artifact_filename": "nhtsa_recalls_ford_mustang_mach_e_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:05.932599+00:00",
+      "reporting_period": "Model Year 2023 (Cumulative safety recall campaigns)",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Raw REST API response)",
+      "content_type": "application/json",
+      "exact_byte_size": 7401,
+      "sha256": "8618f849b64f586b64d8efb0b02de983e30652aacf1ed5beebf9915ff04da085",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_RECALLS_API_CAMPAIGN_COUNT_6",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "NHTSA Campaign Number (NHTSACampaignNumber)",
+        "Manufacturer recall campaign identifier",
+        "Potentially affected vehicle population count (Notes / Consequence)",
+        "Component involved (Component: ELECTRICAL SYSTEM, BATTERY, STEERING, etc.)",
+        "Summary of safety defect description (Summary)",
+        "Safety risk description (Conequence)",
+        "Corrective remedy description (Remedy: OTA software update vs dealer physical repair)",
+        "Manufacturer recall notification date"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Recall counts do not independently establish product defect frequency or reliability; many modern EV recalls are delivered seamlessly via Over-The-Air (OTA) software patches",
+        "Affected vehicle population figures often span multiple model years and related vehicle platforms"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-RECALLS-FORD-F150LIGHTNING-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA)",
+      "source_title": "NHTSA Safety Recalls: Ford F-150 Lightning MY2023",
+      "original_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=F-150%20LIGHTNING&modelYear=2023",
+      "api_query_parameters": {
+        "make": "ford",
+        "model": "F-150 LIGHTNING",
+        "modelYear": "2023"
+      },
+      "artifact_filename": "nhtsa_recalls_ford_f150_lightning_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:07.145938+00:00",
+      "reporting_period": "Model Year 2023 (Cumulative safety recall campaigns)",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Raw REST API response)",
+      "content_type": "application/json",
+      "exact_byte_size": 2393,
+      "sha256": "26007da8037cbc9739d26b379123569e7e4b88397fcc7af359496ea0e6ec24c3",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_RECALLS_API_CAMPAIGN_COUNT_2",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "NHTSA Campaign Number (NHTSACampaignNumber)",
+        "Manufacturer recall campaign identifier",
+        "Potentially affected vehicle population count (Notes / Consequence)",
+        "Component involved (Component: ELECTRICAL SYSTEM, BATTERY, STEERING, etc.)",
+        "Summary of safety defect description (Summary)",
+        "Safety risk description (Conequence)",
+        "Corrective remedy description (Remedy: OTA software update vs dealer physical repair)",
+        "Manufacturer recall notification date"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Recall counts do not independently establish product defect frequency or reliability; many modern EV recalls are delivered seamlessly via Over-The-Air (OTA) software patches",
+        "Affected vehicle population figures often span multiple model years and related vehicle platforms"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-RECALLS-FORD-ETRANSIT-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA)",
+      "source_title": "NHTSA Safety Recalls: Ford E-Transit MY2023",
+      "original_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=ford&model=E-TRANSIT&modelYear=2023",
+      "api_query_parameters": {
+        "make": "ford",
+        "model": "E-TRANSIT",
+        "modelYear": "2023"
+      },
+      "artifact_filename": "nhtsa_recalls_ford_etransit_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:07.310614+00:00",
+      "reporting_period": "Model Year 2023 (Cumulative safety recall campaigns)",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Raw REST API response)",
+      "content_type": "application/json",
+      "exact_byte_size": 1215,
+      "sha256": "db63aafcf35cb0e15d0c5baf146ba906813f1dbf679910f0b91ae45b41608bc7",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_RECALLS_API_CAMPAIGN_COUNT_1",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "NHTSA Campaign Number (NHTSACampaignNumber)",
+        "Manufacturer recall campaign identifier",
+        "Potentially affected vehicle population count (Notes / Consequence)",
+        "Component involved (Component: ELECTRICAL SYSTEM, BATTERY, STEERING, etc.)",
+        "Summary of safety defect description (Summary)",
+        "Safety risk description (Conequence)",
+        "Corrective remedy description (Remedy: OTA software update vs dealer physical repair)",
+        "Manufacturer recall notification date"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Recall counts do not independently establish product defect frequency or reliability; many modern EV recalls are delivered seamlessly via Over-The-Air (OTA) software patches",
+        "Affected vehicle population figures often span multiple model years and related vehicle platforms"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-RECALLS-TESLA-MODELY-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA)",
+      "source_title": "NHTSA Safety Recalls: Tesla Model Y MY2023 (Mach-E Competitor)",
+      "original_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=tesla&model=MODEL%20Y&modelYear=2023",
+      "api_query_parameters": {
+        "make": "tesla",
+        "model": "MODEL Y",
+        "modelYear": "2023"
+      },
+      "artifact_filename": "nhtsa_recalls_tesla_model_y_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:08.307330+00:00",
+      "reporting_period": "Model Year 2023 (Cumulative safety recall campaigns)",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Raw REST API response)",
+      "content_type": "application/json",
+      "exact_byte_size": 19729,
+      "sha256": "7cb978558f9e71ffa171df2567211dc1f4479df4158f1f1c1b71d51557f80d0b",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_RECALLS_API_CAMPAIGN_COUNT_17",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "NHTSA Campaign Number (NHTSACampaignNumber)",
+        "Manufacturer recall campaign identifier",
+        "Potentially affected vehicle population count (Notes / Consequence)",
+        "Component involved (Component: ELECTRICAL SYSTEM, BATTERY, STEERING, etc.)",
+        "Summary of safety defect description (Summary)",
+        "Safety risk description (Conequence)",
+        "Corrective remedy description (Remedy: OTA software update vs dealer physical repair)",
+        "Manufacturer recall notification date"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Recall counts do not independently establish product defect frequency or reliability; many modern EV recalls are delivered seamlessly via Over-The-Air (OTA) software patches",
+        "Affected vehicle population figures often span multiple model years and related vehicle platforms"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-RECALLS-RIVIAN-R1T-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA)",
+      "source_title": "NHTSA Safety Recalls: Rivian R1T MY2023 (F-150 Lightning Competitor)",
+      "original_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=rivian&model=R1T&modelYear=2023",
+      "api_query_parameters": {
+        "make": "rivian",
+        "model": "R1T",
+        "modelYear": "2023"
+      },
+      "artifact_filename": "nhtsa_recalls_rivian_r1t_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:08.540776+00:00",
+      "reporting_period": "Model Year 2023 (Cumulative safety recall campaigns)",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Raw REST API response)",
+      "content_type": "application/json",
+      "exact_byte_size": 8349,
+      "sha256": "ead6d0caa38fd875b587d66f0da881ea5d2cb7df3774b92d7b3efcdcfc45b731",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_RECALLS_API_CAMPAIGN_COUNT_8",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "NHTSA Campaign Number (NHTSACampaignNumber)",
+        "Manufacturer recall campaign identifier",
+        "Potentially affected vehicle population count (Notes / Consequence)",
+        "Component involved (Component: ELECTRICAL SYSTEM, BATTERY, STEERING, etc.)",
+        "Summary of safety defect description (Summary)",
+        "Safety risk description (Conequence)",
+        "Corrective remedy description (Remedy: OTA software update vs dealer physical repair)",
+        "Manufacturer recall notification date"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Recall counts do not independently establish product defect frequency or reliability; many modern EV recalls are delivered seamlessly via Over-The-Air (OTA) software patches",
+        "Affected vehicle population figures often span multiple model years and related vehicle platforms"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-RECALLS-RIVIAN-EDV-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA)",
+      "source_title": "NHTSA Safety Recalls: Rivian EDV Commercial Van MY2023 (E-Transit Competitor)",
+      "original_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=rivian&model=EDV&modelYear=2023",
+      "api_query_parameters": {
+        "make": "rivian",
+        "model": "EDV",
+        "modelYear": "2023"
+      },
+      "artifact_filename": "nhtsa_recalls_rivian_edv_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:09.603242+00:00",
+      "reporting_period": "Model Year 2023 (Cumulative safety recall campaigns)",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Raw REST API response)",
+      "content_type": "application/json",
+      "exact_byte_size": 2192,
+      "sha256": "5e407a18eab9d41d72f777703b0be1813aa2c385f1360aa85f193564654d3d59",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_RECALLS_API_CAMPAIGN_COUNT_2",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "NHTSA Campaign Number (NHTSACampaignNumber)",
+        "Manufacturer recall campaign identifier",
+        "Potentially affected vehicle population count (Notes / Consequence)",
+        "Component involved (Component: ELECTRICAL SYSTEM, BATTERY, STEERING, etc.)",
+        "Summary of safety defect description (Summary)",
+        "Safety risk description (Conequence)",
+        "Corrective remedy description (Remedy: OTA software update vs dealer physical repair)",
+        "Manufacturer recall notification date"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Recall counts do not independently establish product defect frequency or reliability; many modern EV recalls are delivered seamlessly via Over-The-Air (OTA) software patches",
+        "Affected vehicle population figures often span multiple model years and related vehicle platforms"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-SAFETY-FORD-MACHE-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA) 5-Star Safety Ratings",
+      "source_title": "NHTSA NCAP 5-Star Safety Ratings: Ford Mustang Mach-E BEV MY2023",
+      "original_url": "https://api.nhtsa.gov/SafetyRatings/modelyear/2023/make/ford/model/MUSTANG%20MACH-E%20BEV",
+      "api_query_parameters": {
+        "make": "ford",
+        "model": "MUSTANG MACH-E BEV",
+        "modelYear": 2023,
+        "vehicle_ids": [
+          17330,
+          17331
+        ]
+      },
+      "artifact_filename": "nhtsa_safety_ford_mustang_mach_e_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:10.810405+00:00",
+      "reporting_period": "Model Year 2023",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Combined official NHTSA model lookup and VehicleId NCAP ratings)",
+      "content_type": "application/json",
+      "exact_byte_size": 3913,
+      "sha256": "e2972b64a94fd1af542f117990461a705025bcaa6b4bef23a41447dbd1db6f75",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_NCAP_5_STAR_SAFETY_RATING_RECORD",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "VehicleDescription, VehicleId",
+        "OverallRating (Overall 5-star score or 'Not Rated')",
+        "OverallFrontCrash, FrontCrashDriverside, FrontCrashPassengerside",
+        "OverallSideCrash, SideCrashDriverside, SideCrashPassengerside",
+        "RolloverRating, RolloverPossibility",
+        "Recommended Safety Technologies (Forward Collision Warning, Lane Departure Warning, Crash Imminent Braking, Dynamic Brake Support)"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Not all vehicle models or drive configurations are crash-tested under NHTSA NCAP (e.g., Mustang Mach-E and E-Transit are rated 'Not Rated' for Overall Frontal/Side Crash by NHTSA; Mach-E was evaluated for Rollover only [5 stars])",
+        "Crash ratings must not be inferred across model years or body styles"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-SAFETY-FORD-F150LIGHTNING-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA) 5-Star Safety Ratings",
+      "source_title": "NHTSA NCAP 5-Star Safety Ratings: Ford F-150 Lightning BEV MY2023",
+      "original_url": "https://api.nhtsa.gov/SafetyRatings/modelyear/2023/make/ford/model/F-150%20%28SUPER%20CREW%29%20LIGHTNING%20BEV",
+      "api_query_parameters": {
+        "make": "ford",
+        "model": "F-150 (SUPER CREW) LIGHTNING BEV",
+        "modelYear": 2023,
+        "vehicle_ids": [
+          17309
+        ]
+      },
+      "artifact_filename": "nhtsa_safety_ford_f150_lightning_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:11.413671+00:00",
+      "reporting_period": "Model Year 2023",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Combined official NHTSA model lookup and VehicleId NCAP ratings)",
+      "content_type": "application/json",
+      "exact_byte_size": 2315,
+      "sha256": "7ec4db7d0338b009776dbb78b11e0584995a13da667aa8c56f685a4fae2e4aec",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_NCAP_5_STAR_SAFETY_RATING_RECORD",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "VehicleDescription, VehicleId",
+        "OverallRating (Overall 5-star score or 'Not Rated')",
+        "OverallFrontCrash, FrontCrashDriverside, FrontCrashPassengerside",
+        "OverallSideCrash, SideCrashDriverside, SideCrashPassengerside",
+        "RolloverRating, RolloverPossibility",
+        "Recommended Safety Technologies (Forward Collision Warning, Lane Departure Warning, Crash Imminent Braking, Dynamic Brake Support)"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Not all vehicle models or drive configurations are crash-tested under NHTSA NCAP (e.g., Mustang Mach-E and E-Transit are rated 'Not Rated' for Overall Frontal/Side Crash by NHTSA; Mach-E was evaluated for Rollover only [5 stars])",
+        "Crash ratings must not be inferred across model years or body styles"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-SAFETY-FORD-ETRANSIT-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA) 5-Star Safety Ratings",
+      "source_title": "NHTSA NCAP 5-Star Safety Ratings: Ford E-Transit (Transit Van BEV) MY2023",
+      "original_url": "https://api.nhtsa.gov/SafetyRatings/modelyear/2023/make/ford/model/TRANSIT%20VAN%20BEV",
+      "api_query_parameters": {
+        "make": "ford",
+        "model": "TRANSIT VAN BEV",
+        "modelYear": 2023,
+        "vehicle_ids": [
+          17340
+        ]
+      },
+      "artifact_filename": "nhtsa_safety_ford_etransit_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:11.879349+00:00",
+      "reporting_period": "Model Year 2023",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Combined official NHTSA model lookup and VehicleId NCAP ratings)",
+      "content_type": "application/json",
+      "exact_byte_size": 1765,
+      "sha256": "d65ef31ea22d5067550560e33dd9f124c42a60bd753c2c451ac91df434301bcf",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_NCAP_5_STAR_SAFETY_RATING_RECORD",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "VehicleDescription, VehicleId",
+        "OverallRating (Overall 5-star score or 'Not Rated')",
+        "OverallFrontCrash, FrontCrashDriverside, FrontCrashPassengerside",
+        "OverallSideCrash, SideCrashDriverside, SideCrashPassengerside",
+        "RolloverRating, RolloverPossibility",
+        "Recommended Safety Technologies (Forward Collision Warning, Lane Departure Warning, Crash Imminent Braking, Dynamic Brake Support)"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Not all vehicle models or drive configurations are crash-tested under NHTSA NCAP (e.g., Mustang Mach-E and E-Transit are rated 'Not Rated' for Overall Frontal/Side Crash by NHTSA; Mach-E was evaluated for Rollover only [5 stars])",
+        "Crash ratings must not be inferred across model years or body styles"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-SAFETY-TESLA-MODELY-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA) 5-Star Safety Ratings",
+      "source_title": "NHTSA NCAP 5-Star Safety Ratings: Tesla Model Y (All Variants) MY2023",
+      "original_url": "https://api.nhtsa.gov/SafetyRatings/modelyear/2023/make/tesla/model/MODEL%20Y%20%28All%20Variants%29",
+      "api_query_parameters": {
+        "make": "tesla",
+        "model": "MODEL Y (All Variants)",
+        "modelYear": 2023,
+        "vehicle_ids": [
+          19946
+        ]
+      },
+      "artifact_filename": "nhtsa_safety_tesla_model_y_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:12.604210+00:00",
+      "reporting_period": "Model Year 2023",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Combined official NHTSA model lookup and VehicleId NCAP ratings)",
+      "content_type": "application/json",
+      "exact_byte_size": 2294,
+      "sha256": "dbf5afbd40aaa713adf7729d0c20dbe9d7a73ac8e6a1b92e9639c70724933b5e",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_NCAP_5_STAR_SAFETY_RATING_RECORD",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "VehicleDescription, VehicleId",
+        "OverallRating (Overall 5-star score or 'Not Rated')",
+        "OverallFrontCrash, FrontCrashDriverside, FrontCrashPassengerside",
+        "OverallSideCrash, SideCrashDriverside, SideCrashPassengerside",
+        "RolloverRating, RolloverPossibility",
+        "Recommended Safety Technologies (Forward Collision Warning, Lane Departure Warning, Crash Imminent Braking, Dynamic Brake Support)"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Not all vehicle models or drive configurations are crash-tested under NHTSA NCAP (e.g., Mustang Mach-E and E-Transit are rated 'Not Rated' for Overall Frontal/Side Crash by NHTSA; Mach-E was evaluated for Rollover only [5 stars])",
+        "Crash ratings must not be inferred across model years or body styles"
+      ]
+    },
+    {
+      "source_id": "SRC-NHTSA-SAFETY-RIVIAN-R1T-MY2023",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA) 5-Star Safety Ratings",
+      "source_title": "NHTSA NCAP 5-Star Safety Ratings: Rivian R1T MY2023",
+      "original_url": "https://api.nhtsa.gov/SafetyRatings/modelyear/2023/make/rivian/model/R1T",
+      "api_query_parameters": {
+        "make": "rivian",
+        "model": "R1T",
+        "modelYear": 2023,
+        "vehicle_ids": [
+          18812
+        ]
+      },
+      "artifact_filename": "nhtsa_safety_rivian_r1t_my2023.json",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:14.507546+00:00",
+      "reporting_period": "Model Year 2023",
+      "model_year_coverage": "MY2023",
+      "file_format": "JSON (Combined official NHTSA model lookup and VehicleId NCAP ratings)",
+      "content_type": "application/json",
+      "exact_byte_size": 1719,
+      "sha256": "8605faae37f25a4f4c84f09441a5eb5a020052920da4393ec1e2a19fc48a0c27",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_NHTSA_NCAP_5_STAR_SAFETY_RATING_RECORD",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "VehicleDescription, VehicleId",
+        "OverallRating (Overall 5-star score or 'Not Rated')",
+        "OverallFrontCrash, FrontCrashDriverside, FrontCrashPassengerside",
+        "OverallSideCrash, SideCrashDriverside, SideCrashPassengerside",
+        "RolloverRating, RolloverPossibility",
+        "Recommended Safety Technologies (Forward Collision Warning, Lane Departure Warning, Crash Imminent Braking, Dynamic Brake Support)"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Not all vehicle models or drive configurations are crash-tested under NHTSA NCAP (e.g., Mustang Mach-E and E-Transit are rated 'Not Rated' for Overall Frontal/Side Crash by NHTSA; Mach-E was evaluated for Rollover only [5 stars])",
+        "Crash ratings must not be inferred across model years or body styles"
+      ]
+    },
+    {
+      "source_id": "SRC-SEC-TSLA-2023-10K",
+      "publisher": "U.S. Securities and Exchange Commission (SEC) / Tesla, Inc.",
+      "source_title": "Tesla, Inc. Annual Report on Form 10-K for Fiscal Year Ended December 31, 2023",
+      "original_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/tsla-20231231.htm",
+      "api_query_parameters": null,
+      "artifact_filename": "sec_tsla_2023_10k.htm",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:16.056231+00:00",
+      "reporting_period": "FY2023 (Ended December 31, 2023)",
+      "model_year_coverage": "CY2023 / FY2023",
+      "file_format": "HTM (HTML with Inline XBRL)",
+      "content_type": "text/html",
+      "exact_byte_size": 2672861,
+      "sha256": "78a6d248242649ac99138a3a7e87dce38b60dbd74c6f8c8f4d8a613e614192ec",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_PRIMARY_SEC_FILING",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "Automotive revenues ($82.42B), Total revenues ($96.77B), Gross margin, Net income ($14.97B)",
+        "Vehicle delivery totals (1,808,581 total deliveries, 1,739,707 Model 3/Y deliveries)",
+        "Capital expenditures ($8.90B), R&D expenses ($3.97B), cash & investments ($29.09B)",
+        "Full-Self-Driving (FSD) revenues, regulatory credits sales ($1.79B), Supercharger network strategy"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Tesla does not report financial results or profit margins separately for Model Y vs Model 3 or other models; reports aggregate automotive segment only",
+        "Production and delivery volumes are combined for Model 3 and Model Y (1.74M combined)"
+      ]
+    },
+    {
+      "source_id": "SRC-SEC-TSLA-2023-DELIVERIES-8K-EX99",
+      "publisher": "U.S. Securities and Exchange Commission (SEC) / Tesla, Inc.",
+      "source_title": "Tesla, Inc. Current Report on Form 8-K Exhibit 99.1 (Q4 2023 & Full Year Deliveries)",
+      "original_url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017024000282/tsla-ex99_1.htm",
+      "api_query_parameters": null,
+      "artifact_filename": "sec_tsla_2023_deliveries_8k_ex99.htm",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:16.679230+00:00",
+      "reporting_period": "CY2023 / Q4 2023 (Filed January 2, 2024)",
+      "model_year_coverage": "CY2023 Deliveries",
+      "file_format": "HTM (HTML with Inline XBRL)",
+      "content_type": "text/html",
+      "exact_byte_size": 23480,
+      "sha256": "cd2b8e8641bf9ff69d67fe00727500867bee19f583cca5899db174519b6cb0d4",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_PRIMARY_SEC_FILING",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "Q4 2023 Model 3/Y production (476,777) and deliveries (461,538)",
+        "Full Year 2023 Model 3/Y production (1,775,159) and deliveries (1,739,707)",
+        "Q4 2023 Total deliveries (484,507) and Full Year 2023 Total deliveries (1,808,581)"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Deliveries are aggregated for Model 3 and Model Y; isolated Model Y volume is not officially disaggregated in SEC filings"
+      ]
+    },
+    {
+      "source_id": "SRC-SEC-RIVN-2023-10K",
+      "publisher": "U.S. Securities and Exchange Commission (SEC) / Rivian Automotive, Inc.",
+      "source_title": "Rivian Automotive, Inc. Annual Report on Form 10-K for Fiscal Year Ended December 31, 2023",
+      "original_url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417824000014/rivn-20231231.htm",
+      "api_query_parameters": null,
+      "artifact_filename": "sec_rivn_2023_10k.htm",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:17.722104+00:00",
+      "reporting_period": "FY2023 (Ended December 31, 2023)",
+      "model_year_coverage": "CY2023 / FY2023",
+      "file_format": "HTM (HTML with Inline XBRL)",
+      "content_type": "text/html",
+      "exact_byte_size": 1804244,
+      "sha256": "f74f710b295e817376e87f0ed1998f126d7838629a050e989026db7fa4fae6e8",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_PRIMARY_SEC_FILING",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "Total revenues ($4.43B), Gross loss ($(2.03B)), Net loss ($(5.43B))",
+        "Total vehicle deliveries (50,122) and production (57,232)",
+        "Average negative gross profit per delivered vehicle, cash & equivalents ($9.37B)",
+        "R1 platform production capacity (Normal, Illinois), commercial van (EDV) partnership with Amazon"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Rivian reports company-wide consolidated financials; separate R1T vs R1S vs EDV gross margins are not disclosed",
+        "Production and delivery volumes are reported in aggregate across all vehicle lines (R1T, R1S, EDV)"
+      ]
+    },
+    {
+      "source_id": "SRC-SEC-RIVN-2023-DELIVERIES-8K-EX99",
+      "publisher": "U.S. Securities and Exchange Commission (SEC) / Rivian Automotive, Inc.",
+      "source_title": "Rivian Automotive, Inc. Current Report on Form 8-K Exhibit 99.1 (Q4 2023 & Full Year Production & Deliveries)",
+      "original_url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417824000002/ex-9914q23deliveryproducti.htm",
+      "api_query_parameters": null,
+      "artifact_filename": "sec_rivn_2023_deliveries_8k_ex99.htm",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:19.650070+00:00",
+      "reporting_period": "CY2023 / Q4 2023 (Filed January 2, 2024)",
+      "model_year_coverage": "CY2023 Deliveries",
+      "file_format": "HTM (HTML with Inline XBRL)",
+      "content_type": "text/html",
+      "exact_byte_size": 11129,
+      "sha256": "c5a74f274ad8d2859dc256a99bdca60fbc474d1d51ada82aa7aa1d9e38d38eb7",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_PRIMARY_SEC_FILING",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "Q4 2023 production (17,541) and deliveries (13,972)",
+        "Full Year 2023 production (57,232) and deliveries (50,122)"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "Aggregate figure across R1T, R1S, and EDV combined; separate R1T truck volume is not published in official SEC releases"
+      ]
+    },
+    {
+      "source_id": "SRC-SEC-GM-2023-10K",
+      "publisher": "U.S. Securities and Exchange Commission (SEC) / General Motors Company",
+      "source_title": "General Motors Company Annual Report on Form 10-K for Fiscal Year Ended December 31, 2023",
+      "original_url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785824000031/gm-20231231.htm",
+      "api_query_parameters": null,
+      "artifact_filename": "sec_gm_2023_10k.htm",
+      "acquisition_timestamp_utc": "2026-10-09T06:49:21.292436+00:00",
+      "reporting_period": "FY2023 (Ended December 31, 2023)",
+      "model_year_coverage": "CY2023 / FY2023",
+      "file_format": "HTM (HTML with Inline XBRL)",
+      "content_type": "text/html",
+      "exact_byte_size": 4035390,
+      "sha256": "b97da20e8c302e0aecdbbeace3b7cdff63f6d6447a016449a6355532ab5e67a2",
+      "retrieval_status": "SUCCESS_HTTP_200",
+      "content_validation_result": "VALIDATED_PRIMARY_SEC_FILING",
+      "provenance_classification": "REAL_PUBLIC_DATA",
+      "data_fields_available": [
+        "Total revenues ($171.84B), Net income ($10.13B), GM North America EBIT-adjusted ($12.31B)",
+        "Ultium battery platform rollout, EV transition strategy, commercial BrightDrop integration disclosures"
+      ],
+      "known_limitations_and_missing_coverage": [
+        "GM EV sales in CY2023 were predominantly legacy Chevrolet Bolt EV/EUV (62,045 units); Ultium-based models (Silverado EV, Hummer EV, BrightDrop) were in low-volume ramp-up"
+      ]
+    }
+  ]
+}
