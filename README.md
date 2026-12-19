@@ -460,7 +460,7 @@ See [`docs/SECURITY.md`](docs/SECURITY.md) and [`docs/AUTHENTICATION_AND_RBAC.md
 - `[ ]` **Unified Knowledge Base Explorer** (`/knowledge-base`) — Overview, Sources, Document Chunks, and Structured Data tables
 - `[ ]` **Semantic Search** (`/knowledge-base` Search tab) — Domain-isolated vector retrieval with page & provenance badges
 - `[ ]` **Recommendation Output** (`/recommendations`) — Multi-criteria comparison and `WITHHELD` / `AVAILABLE` score handling
-- `[ ]` **Executive PDF Report** (`/reports/[id]` & exported PDF) — 20-section deterministic brief and citation audit trail
+- `[ ]` **Executive PDF Report** (`/reports/[id]` & exported PDF) — 20-section deterministic brief and citation audit trail.
 
 ---
 
