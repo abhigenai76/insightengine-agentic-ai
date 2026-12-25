@@ -4,7 +4,7 @@
 
 InsightEngine (implementing the **StrategOS AI** decision-support context) is a full-stack enterprise decision intelligence platform built with **FastAPI**, **Next.js**, **LangGraph**, **PostgreSQL**, and **Qdrant**. It transforms complex executive strategic questions into structured, evidence-grounded analyses, isolated what-if simulations, multi-criteria strategic recommendations, and auditable 20-section PDF executive decision briefs.
 
-> **Decision-Support Only:** InsightEngine strictly provides analytical decision support for human executives. It does not execute external business actions, modify corporate systems, or fabricate financial projections where empirical disclosures are unavailable.
+> **Decision-Support Only:** InsightEngine strictly provides analytical decision support for human executives. It does not execute external business actions, modify corporate systems, or fabricate financial projections where empirical disclosures are unavailable
 
 ---
 
